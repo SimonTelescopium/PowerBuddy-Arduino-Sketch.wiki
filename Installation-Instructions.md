@@ -6,7 +6,8 @@
 * Open the Arduino IDE and use it to open the *.ino file
 * Edit the sketch as indicated in the comments to configure the sketch to how you have set-up your Arduino.
 * save the modified sketch then hit the upload button.
-* Finally test the Arduino is responding as desired 
+* Finally test the Arduino is responding as desired
+* **read the comments** I spent ages writing them for **<u>you</u>** 
 
 ## Detailed Configuration Guide
 You need to configure the Arduino sketch to suit your needs - **don't worry it is easy** and no coding experience is needed.<p>
