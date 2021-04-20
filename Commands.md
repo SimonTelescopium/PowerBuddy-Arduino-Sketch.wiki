@@ -1,6 +1,6 @@
-/* ------------------------------------------------------------------------------------
-                                    Command Syntax        (you don't need to know this)
-   ------------------------------------------------------------------------------------                                            
+
+# Command Syntax        (you don't need to know this)
+                                  
      
     : resets buffer (put this before every command)
     # terminates command (put this after every command)
