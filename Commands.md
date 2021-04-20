@@ -9,6 +9,7 @@
 **COMMANDS ARE CASE SENSITIVE**
      
 UPPERCASE = WRITE COMMAND
+
 lowercase = read command
 
       
@@ -26,10 +27,10 @@ lowercase = read command
 ## EXAMPLES
 you can test these with the serial monitor (inverted commas are not part of the string) 
 
-                                **x **= relay number 0 - 7
-                          **B **= Boolean logic, 1 = on, 0 = off
-          **$30** = string of up to 30 characters (do not use : or # in this string)
-          **$62** = string of up to 62 characters (do not use : or # in this string)
+                                x = relay number 0 - 7
+                          B = Boolean logic, 1 = on, 0 = off
+          $30 = string of up to 30 characters (do not use : or # in this string)
+          $62 = string of up to 62 characters (do not use : or # in this string)
                           
     EXAMPLE      GENERIC EXAMPLE  RESPONSE    COMMENTS          
     ':S01#'         ':SxB#'       ':SxB#'     turn on(1)/off(0) relay (x) 
