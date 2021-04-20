@@ -10,4 +10,4 @@ You can control the PowerBuddy directly using a serial port terminal - such as t
 
 [UNO Wiring](https://github.com/SimonTelescopium/PowerBuddy-Arduino-Sketch/wiki/Arduino-Wiring)
 
-[Serial Commands] (https://github.com/SimonTelescopium/PowerBuddy-Arduino-Sketch/wiki/Commands)
+[Serial Commands](https://github.com/SimonTelescopium/PowerBuddy-Arduino-Sketch/wiki/Commands)
